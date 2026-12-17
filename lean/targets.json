@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011556-C704-LogarithmicDensityWithBoundedTwoSumRepresentations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e6aa552db3f49e120ff61c1ec54e25125e5e94721070b1f340ccfa0edf5e080d",
+      "source": {
+        "revision": "ba419c670bc328c4f8ab3c2dd2564e32b8c1b73e",
+        "path": "README.md",
+        "sha256": "9bcc88a328ac19d4d5e2694c40af18e5327c1f93cd314ec569b8d18c19055dd0",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 6, printed p. 169 (PDF p. 5), paragraph below equation (6), question beginning “Does there exist such a sequence”. The counting function is defined on the same page.",
+        "prior_credit": "Paul Erdős asks the logarithmic-power question after citing his joint construction with Alfréd Rényi for polynomially weaker counting bounds."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an infinite set $A\\subseteq\\mathbb Z_{>0}$ and a real constant $c>0$ such that $r_A(n)$ is uniformly bounded and\n\n$$\nh_A(N)>\\frac{\\sqrt{N}}{(\\log N)^c}\n$$\n\nfor every sufficiently large integer $N$?",
+          "title": "A logarithmic density bound with uniformly bounded two-sum representations",
+          "value": "This fixes the power of the logarithm as an existential parameter, and makes the counting threshold and uniform bound on representations explicit."
+        },
+        "zh": {
+          "statement": "是否存在无限集 $A\\subseteq\\mathbb Z_{>0}$ 和实常数 $c>0$，使 $r_A(n)$ 一致有界，且对所有充分大的整数 $N$ 都有\n\n$$\nh_A(N)>\\frac{\\sqrt{N}}{(\\log N)^c}\n$$",
+          "title": "二元和表示数一致有界时的对数修正计数下界",
+          "value": "把对数幂指数作为存在量化的参数，并明确计数下界的起始阈值与表示数的一致上界。"
+        }
+      }
+    }
+  }
 }
